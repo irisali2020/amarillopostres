@@ -19,14 +19,9 @@ function EliminarProducto() {
         method: 'DELETE',
       });
      
-      if (!respuesta.ok) {
-        throw new Error('Error al eliminar el producto.');
-      }
-
-
+      if (!respuesta.ok) throw new Error('Error al eliminar el producto.');    
       alert('Producto eliminado correctamente.');
-     
-     navigate('/productos');
+      navigate('/ListaProductos');
      setTimeout(() => {
       window.location.reload();
     }, 100);
