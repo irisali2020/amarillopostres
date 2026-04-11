@@ -77,7 +77,7 @@ function FormularioProducto() {
 
       const data = await respuesta.json();
       alert('Producto agregado correctamente');
-      return data;
+      navigate('/ListaProductos');
     } catch (error) {
       alert('Hubo un problema al agregar el producto.');
       throw error;

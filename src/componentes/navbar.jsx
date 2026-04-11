@@ -104,8 +104,8 @@ const NavbarContainer = styled.nav`
 const NavbarSpacer = styled.div`
   height: 80px;
 
-  @media (max-width: 991.98px) {
-    height: 76px;
+  @media (max-width: 768px) {
+    height: 40px;
   }
 `;
 
